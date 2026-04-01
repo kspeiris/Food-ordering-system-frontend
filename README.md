@@ -2,7 +2,7 @@
   <img src="frontend/de2fb4a7-4449-4dc1-a28d-2ea2f3dcda48.png" alt="KaemaHub logo" width="260" />
 </p>
 
-<h1 align="center">KaemaHub Food Ordering Frontend</h1>
+<h1 align="center">කෑමHub🍽️🔥 Food Ordering Frontend</h1>
 
 <p align="center">
   Modern food ordering frontend built with React, Vite, React Router, and Tailwind CSS.
